@@ -15,7 +15,7 @@ Before compiling, you'll want to insure that you have the following libraries av
 * `Xinerama`
 * `Xcursor`  
 
-_To double check these dependencies, you can look at the_ `LINKER_FLAGS` _line in the_ [Makefile](https://github.com/tek256/engine/blob/master/Makefile#L12). _They should be clearly labelled!_
+_To double check these dependencies, you can look at the_ `LINKER_FLAGS` _line in the_ [Makefile](https://github.com/tek256/astera/blob/master/Makefile#L12). _They should be clearly labelled!_
 
 You can just run the following commands once you have the dependencies and most all of the engine's build will be complete:  
 `chmod +x unix_setup`  
@@ -69,7 +69,7 @@ This sets up the path for the following sections. Change the following directori
 * Check out the engine (this guide assumes the code will live in `C:\Code\engine`)
   * `c:`
   * `cd \Code`
-  * `git clone https://github.com/tek256/engine`
-  * `cd engine`
+  * `git clone https://github.com/tek256/astera`
+  * `cd astera`
 * *READ* the prerequisites & Setting up dependencies section and follow the directions there to build the dependencies and set up your path correctly.
 * Once your dependencies are built and your path is set up, you can build the engine by typing: `mingw32-make`
