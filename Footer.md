@@ -1,0 +1,2 @@
+<p align="center"><span><a href="https://github.com/tek256/engine/wiki/Getting-Started/">Getting Started</a> | <a href="https://github.com/tek256/engine/blob/master/CONTRIBUTING.md">Contributing</a> | <a href="https://github.com/tek256/engine/blob/master/LICENSE">License</a> | <a href="https://discordapp.com/invite/63GvpMh">Discord</a></span>
+    </p>
