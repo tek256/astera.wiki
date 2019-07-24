@@ -1,9 +1,3 @@
-<div id="header">
-    <p align="center">
-      <img width="64px" height="64px" style="border-radius: 6px;" src="https://github.com/tek256/engine/blob/master/res/tex/icon.png"><br><br>
-      <b>engine</b><br>
-      <span font-size="12px">Made by <a href="http://tek256.com">Devon</a> with love.</span><br><br>
-      <span><a href="https://github.com/tek256/engine/wiki/Getting-Started/">Getting Started</a> | <a href="https://github.com/tek256/engine/blob/master/CONTRIBUTING.md">Contributing</a> | <a href="https://github.com/tek256/engine/blob/master/LICENSE">License</a> | <a href="https://discordapp.com/invite/63GvpMh">Discord</a></span>
-    </p>
-</div>
-
+Welcome to the astera wiki!
+Here you'll find general guides & tips of helping build the library into your projects.
+If there is something you'd like to see written out, feel free to submit an [issue](https://github.com/tek256/astera/issues/) and make a request!
