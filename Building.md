@@ -99,4 +99,5 @@ Under construction, and coming soon!
 
 
 ### Make Options
-Under construction
+If you want to target a specific compiler for your system without using astera's default target compiler, you can run `make CC=compiler_here`  
+More soon
