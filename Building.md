@@ -3,7 +3,7 @@ To get started with compiling the engine there is a setup script file provided. 
 
 Both `GLFW` and `OpenAL-Soft` rely on [CMake](https://cmake.org/), so please insure that you have it installed.
 
-Currently, Astera only builds via regular `make` systems, all of the current examples use it as well. If you're interested in porting it to a different build system, please feel free to make a fork!
+Currently, Astera only builds via a standard `Makefile`. All of the current examples use it as well. If you're interested in porting it to a different build system, please feel free to make a fork!
 
 - [Linux Setup](#linux-setup)
 - [Windows Setup (MinGW)](#windows-setup-mingw)
@@ -11,8 +11,10 @@ Currently, Astera only builds via regular `make` systems, all of the current exa
 - [Mac OSX Setup](#mac-osx-setup)
 - [Make Options](#make-options)
 
+
+
 ### Linux Setup
-The linux setup is relatively straightforward. If you run into any issues, please check that you have all the required packages installed and are running the commands from the correct directory within your terminal! To find a solution you can always check the [issues](https://github.com/tek256/astera/issues) page. 
+If you run into any issues, please check that you have all the required packages installed and are running the commands from the correct directory within your terminal! To find a solution you can always check the [issues](https://github.com/tek256/astera/issues) page. 
 
 #### 0. Dependencies
 
@@ -54,6 +56,8 @@ make
 Below will be a listing of `make options` which will list out options for you to target a specific build from the repository.
 Alternatively you can run the `Makefile` by calling your system's version of `make` within the directory of each example. 
 
+
+
 ### Windows Setup (MinGW)
 Astera currently doesn't have a build path for Visual Studio or CMake, because of it the library currently relies on [MinGW](http://mingw.org/). If you're interesting in helping make a visual studio solution for astera, please open a fork!
 
@@ -82,11 +86,17 @@ Alternatively you can run the `Makefile` by calling your system's version of `ma
 
 _Note: This setup is written for the MinGW compiler suite on Windows currently. More ways of compiling will be added later!_
 
+
+
 ### BSD Setup
 Under construction, and coming soon! 
 
+
+
 ### Mac OSX Setup
 Under construction, and coming soon!
+
+
 
 ### Make Options
 Under construction
