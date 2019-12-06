@@ -7,6 +7,8 @@ Currently, Astera only builds via regular `make` systems, all of the current exa
 
 - [Linux Setup](#linux-setup)
 - [Windows Setup (MinGW)](#windows-setup-mingw)
+- [BSD Setup](#bsd-setup)
+- [Mac OSX Setup](#mac-osx-setup)
 - [Make Options](#make-options)
 
 ### Linux Setup
@@ -79,6 +81,12 @@ Below will be a listing of `make options` which will list out options for you to
 Alternatively you can run the `Makefile` by calling your system's version of `make` within the directory of each example. 
 
 _Note: This setup is written for the MinGW compiler suite on Windows currently. More ways of compiling will be added later!_
+
+### BSD Setup
+Under construction, and coming soon! 
+
+### Mac OSX Setup
+Under construction, and coming soon!
 
 ### Make Options
 Under construction
