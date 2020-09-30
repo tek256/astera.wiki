@@ -1,11 +1,16 @@
-Please note: This is still currently under construction and is within the early versions of Astera! If you find any errors, please open an [issue](https://github.com/tek256/astera/issues/) or submit a [pull request](https://github.com/tek256/astera/compare>)!
+Audio Guide
+===========
+
+Please note: This is still currently under construction and is within the early versions of Astera! If you find any errors, please open an `issue <https://github.com/tek256/astera/issues/>`_ or submit a `pull request <https://github.com/tek256/astera/compare>`_!
 
 
-### Initialization
+Initialization
+^^^^^^^^^^^^^^
 
 In order to use the audio system, you'll want to create an audio context. To do so, you should call ``a_ctx_create``:
 
-```c
+.. code-block:: c
+
   /* Create an audio context for playback
    * device - the device's name to use (NULL for default)
    * layers - the number of layers to create for managing sounds
@@ -17,13 +22,16 @@ In order to use the audio system, you'll want to create an audio context. To do 
    a_ctx* a_ctx_create(const char* device, uint8_t layers, uint16_t max_sfx,
                        uint16_t max_buffers, uint16_t max_songs, uint16_t max_fx,
                        uint16_t max_filters, uint32_t pcm_size);
-```
 
-### Buffers
 
-Buffers or `a_buf` types are meant to be small individual sound effects that you use for `a_sfx` playback. You can use either `WAV` or `OGG` files for these. You can create these buffers by calling `a_buf_create`: 
 
-```c
+Buffers
+^^^^^^^
+
+Buffers or ``a_buf`` types are meant to be small individual sound effects that you use for ``a_sfx`` playback. You can use either ``WAV`` or ``OGG`` files for these. You can create these buffers by calling ``a_buf_create``: 
+
+.. code-block:: c
+
   /* Create an audio buffer (generally small sounds)
    * ctx - the context to manage the buffer with
    * data - the raw data of the buffer
@@ -33,13 +41,15 @@ Buffers or `a_buf` types are meant to be small individual sound effects that you
    * returns: ID of the buffer in the context (non-zero, 0 = fail) */
   uint16_t a_buf_create(a_ctx* ctx, unsigned char* data, uint32_t data_length,
                         const char* name, uint8_t is_ogg);
-```
 
-### Songs
 
-Songs or `a_song` types are meant to be longer music / song files which shouldn't be buffered & decoded all in one go. These types utilize a specified number of smaller buffers in order to buffer ahead of playback to allow time for decoding. Currently, these are only creatable using `OGG` files, tho in future versions it is a goal to use `WAV` file streaming as well. You can create these types using `a_song_create`: 
+Songs
+^^^^^
 
-```c
+Songs or ``a_song`` types are meant to be longer music / song files which shouldn't be buffered & decoded all in one go. These types utilize a specified number of smaller buffers in order to buffer ahead of playback to allow time for decoding. Currently, these are only creatable using ``OGG`` files, tho in future versions it is a goal to use ``WAV`` file streaming as well. You can create these types using ``a_song_create``: 
+
+.. code-block:: c
+
   /* Create a song
    * ctx - the context to create the song within
    * data - the raw (OGG Vorbis) file data
@@ -50,17 +60,19 @@ Songs or `a_song` types are meant to be longer music / song files which shouldn'
   uint16_t a_song_create(a_ctx* ctx, unsigned char* data, uint32_t data_length,
                          const char* name, uint16_t packets_per_buffer,
                          uint8_t buffers, uint32_t max_buffer_size);
-```
 
-### Layers
+Layers
+^^^^^^
 
-Layers in the audio system are meant to be a means to manage a number of like `sfx` and `song`'s. You can automatically adjust the gain/volume of a layer with `a_layer_set_gain`. As well as add / remove sfx and song's with `a_layer_add_xxx` and `a_layer_remove_xxx`. 
+Layers in the audio system are meant to be a means to manage a number of like ``sfx`` and ``song``'s. You can automatically adjust the gain/volume of a layer with ``a_layer_set_gain``. As well as add / remove sfx and song's with ``a_layer_add_xxx`` and ``a_layer_remove_xxx``. 
 
-### Playback
+Playback
+^^^^^^^^
 
-Playback in Astera is relatively straightforward. You manage realtime playback via an `a_req` type. Which you can create using `a_req` create: 
+Playback in Astera is relatively straightforward. You manage realtime playback via an ``a_req`` type. Which you can create using ``a_req`` create: 
 
-```c
+.. code-block:: c
+
   /* Create a request structure
    * position - the position in 3D space to play the song/sound
    * gain - the gain to apply to this song/sound
@@ -74,20 +86,21 @@ Playback in Astera is relatively straightforward. You manage realtime playback v
   a_req a_req_create(vec3 position, float gain, float range, uint8_t loop,
                      uint16_t* fx, uint16_t fx_count, uint16_t* filters,
                      uint16_t filter_count);
-```
+
 
 An example of creating a simple request looks something like this: 
 
-```c
+.. code-block:: c
+
   vec3 position = {0.0f, 0.0f, 0.0f};
   // Position, gain, range, looping, no fx, no fx, no filters, no filters
   a_req request = a_req_create(position, 1.f, 100.f, 0, 0, 0, 0, 0);
-```
 
-After you have the request type, you can call `a_sfx_play` or `a_song_play` in order to play the song or buffer! 
+After you have the request type, you can call ``a_sfx_play`` or ``a_song_play`` in order to play the song or buffer! 
 Here's a small example: 
 
-```c
+.. code-block:: c
+
   asset_t* song_data = asset_get("resources/audio/thingy.ogg");
   uint16_t song_id = a_song_create(audio_ctx, song_data->data, song_data->data_length,
                           "test", 32, 4, 4096 * 4);
@@ -102,4 +115,3 @@ Here's a small example:
   while(1) {
     a_ctx_update(audio_ctx);
   }
-```
