@@ -69,6 +69,8 @@ Here are a few package lists for various Linux Distributions in case you need th
   
 **Arch Linux**
 
+.. code-block:: 
+
   sudo pacman -S mesa libx11 libxi libxinerama libxcursor
 
 
