@@ -2,6 +2,12 @@ Foreword
 ^^^^^^^^
 In order to compile astera please make sure that you have a newer version of `CMake <https://cmake.org/download/>`_ (3.16+) installed.  
 
+If you have CMake installed but don't know the version, you can check with the command: 
+
+.. code-block::
+   
+  cmake --version
+
 Setup
 ^^^^^
 
