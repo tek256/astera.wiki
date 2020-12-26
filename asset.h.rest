@@ -91,3 +91,45 @@ PAK File Type
 ^^^^^^^^^^^^^
 
 In the engine, Astera uses it's own version of a PAK file. There are a few different tools provided, such as the ``pakutil`` tool in the ``tools/`` directory for creating / managing PAK files. To make sure that the tools directory is being built, at generation time enable ``-DASTERA_BUILD_TOOLS=ON``. As well, there are functions in the ``asset.h`` header for writing pak files. You can disable these from being included with ``ASTERA_NO_PAK_WRITE``. 
+
+
+REFERENCE
+^^^^^^^^^
+
+This is reference section is meant to be a programmer's companion when using astera!
+
+NOTE: This is still under construction, feedback is welcome!
+
+Function Ordering
+^^^^^^^^^^^^^^^^^
+
+The only order specific functions for the asset header is the initialization of asset maps.
+
+1. ``asset_map_create_zip`` or ``asset_map_create_pak``
+2. ``asset_map_get``
+3. ``asset_map_free``
+
+Macros
+^^^^^^
+
+None currently.
+
+
+PAK File Type
+^^^^^^^^^^^^^
+
+Astera writes its own version of PAK files, these files follow this outline:
+
+.. code-block:: c
+
+  /* HEADER LAYOUT (bytes)
+   * 0 - ID
+   * 4 - count
+   * 8 - file_size (bytes)
+   * 12 - checksum (64-bit)
+   *
+   * FILE LAYOUT (bytes)
+   * 0  - pack_header_t
+   * 20 - entries (* count)
+   * n  - start of files */
+
