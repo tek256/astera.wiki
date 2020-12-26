@@ -1,11 +1,31 @@
 ### About
-Astera is a game library focused on performance, portability, and maintainability. Astera aims to rely on as few dependencies as possible.  
+Astera is a 2D game library written in C99 focused on performance, portability, and maintainability. Astera aims to rely on as few dependencies as possible.  
 
-#### Latest Release: 0.01  
+#### Latest Release: 1.0
+
+### Features
+```
+- Deferred & Forward Rendering
+- Collision Dection + Resolution
+- 3D Audio + basic Audio Effects & Filters
+- Asset Management
+- UI System
+- Input System
+```
+
+### Target Platforms
+Here are the target platforms for this library:  
+```
+- Windows
+- Linux
+- Mac OSX (NOTE: Currently audio is unsupported on Mac)
+- BSD
+``` 
+
+_NOTE: I'm always open to adding more target platforms!_
 
 ### Libraries Used
-[GLFW](https://github.com/glfw/glfw), [OpenAL-Soft](https://github.com/kcat/openal-soft), [GLAD](https://github.com/Dav1dde/glad), [STB](https://github.com/nothings/stb/) Image & Vorbis, [nanovg](https://github.com/memononen/nanovg), and [ZIP](https://github.com/kuba--/zip).
-
+[GLFW](https://github.com/glfw/glfw), [GLAD](https://github.com/Dav1dde/glad), [STB](https://github.com/nothings/stb/) Image & Vorbis, [nanovg](https://github.com/memononen/nanovg).
 
 ### Special Thanks
 [Isabella Muerte](https://github.com/slurps-mad-rips) for being a patient friend and helping create the build system.  
