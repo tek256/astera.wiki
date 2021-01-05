@@ -46,7 +46,7 @@ You can create the respective structs with
 Movement
 ^^^^^^^^
 
-In order to keep the collider structures up to date with accurate positions, you can call the `c_circle_move` or `c_aabb_move` functions to move the positions, or modify the structure's data directly.
+In order to keep the collider structures up to date with accurate positions, you can call the ``c_circle_move`` or ``c_aabb_move`` functions to move the positions, or modify the structure's data directly.
 
 Resolution
 ^^^^^^^^^^
