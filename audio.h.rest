@@ -112,9 +112,3 @@ Here's a small example:
   while(1) {
     a_ctx_update(audio_ctx);
   }
-
-
-REFERENCE
-^^^^^^^^^
-
-To be written.
