@@ -63,7 +63,7 @@ sudo apk add mesa-dev libxrandr-dev libx11-dev libxi-dev freeglu-dev libxinerama
 **Void Linux**:
 
 ```
-sudo xbps-install MesaLib-devel libXrandr-devel libXinerama-devel libXcursor-devel libXi-devel
+sudo xbps-install MesaLib-devel libXrandr-devel libXinerama-devel libXcursor-devel libXi-devel libopenal-devel
 ```
 
 **Arch Linux**
