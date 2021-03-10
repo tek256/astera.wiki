@@ -50,7 +50,7 @@ Here are a few package lists for various Linux Distributions in case you need th
 
 **Ubuntu**:
 ```
-sudo apt install mesa-common-dev libx11-dev libxrandr-dev libxi-dev xorg-dev libgl1-mesa-dev libglu1-mesa-dev
+sudo apt install mesa-common-dev libx11-dev libxrandr-dev libxi-dev xorg-dev libgl1-mesa-dev libglu1-mesa-dev libopenal-dev
 ```
 
 
@@ -69,25 +69,23 @@ sudo xbps-install MesaLib-devel libXrandr-devel libXinerama-devel libXcursor-dev
 **Arch Linux**
 
 ```
-sudo pacman -S mesa libx11 libxi libxinerama libxcursor
+sudo pacman -S mesa libx11 libxi libxinerama libxcursor openal-git
 ```
 
 NOTE: If you have a package manager on here that you'd like to see added, please create an issue and add the package names if you know them!
 
-### Mac Dependencies
+### OpenAL (Mac & Linux)
 
+For whatever reason, Apple appears to really not like OpenAL in particular. If you're on a Linux Distro which package manager doesn't have an `OpenAL(-dev)` package, you can follow these steps as well. You can compile and install [OpenAL Soft](https://github.com/kcat/openal-soft) which can work as a drop-in replacement for the otherwise deprecated OpenAL. 
 
-For whatever reason, Apple appears to really not like OpenAL in particular. To use audio/compile on Mac, it's recommended to install [OpenAL Soft](https://github.com/kcat/openal-soft) which can work as a drop-in replacement for the otherwise deprecated OpenAL. 
+(MAC:) To install OpenAL-Soft you'll have to either download and compile it yourself or install it [Homebrew](https://brew.sh/).
 
-To install OpenAL-Soft you'll have to either download and compile it yourself or install it [Homebrew](https://brew.sh/).
-
-To download and compile you can try something similar to:
+(MAC/Linux/Windows:) To download and compile you can try something similar to:
 
 ```
 git clone https://github.com/kcat/openal-soft
 cd openal-soft
-cmake -Bbuild -S. 
-cmake --build build
+cmake ..
 ```
   
 To install via homebrew, make sure you have homebrew installed and then run:
