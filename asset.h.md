@@ -113,11 +113,11 @@ astera writes its own version of PAK files, these files follow this outline:
 /* HEADER LAYOUT (bytes)
  * 0 - ID
  * 4 - count
- * 8 - file_size (bytes)
+ * 8 - file_size (# of bytes)
  * 12 - checksum (64-bit)
  *
  * FILE LAYOUT (bytes)
- * 0  - pack_header_t
+ * 0  - pak_header_t
  * 20 - entries (* count)
  * n  - start of files */
 ```
