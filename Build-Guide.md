@@ -32,7 +32,7 @@ Everything compiled will be located within the `astera/build` directory now.
 
 ## Linux Dependencies
 
-If you run into any issues, please check that you have all the required packages installed and are running the commands from the correct directory within your terminal! To find a solution you can always check the (issues)[https://github.com/tek256/astera/issues] page. 
+If you run into any issues, please check that you have all the required packages installed and are running the commands from the correct directory within your terminal! To find a solution you can always check the [issues](https://github.com/tek256/astera/issues) page. 
 
 Before compiling, you'll want to insure that you have the following libraries available on your system:
 
