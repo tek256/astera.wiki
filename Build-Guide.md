@@ -104,7 +104,7 @@ In Astera's build system there are a few togglable options you can use:
 
 ## CMake Options
 
-If you want to specify a CMake Generator, you can add `-G` and then your option, I'm partial to ninja, so I'd add `-GNinja`. You can read more about CMake Generators [here](https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html).
+If you want to specify a CMake Generator, you can add `-G` and then your option, I'm partial to [ninja](https://ninja-build.org/), so I'd add `-GNinja`. You can read more about CMake Generators [here](https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html).
 
 If you want to try and compile a specific candidate type (Release vs Debug), you can specify `-DCMAKE_BUILD_TYPE` with either `Release` or `Debug`. Which would look something like this:
 
