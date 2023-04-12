@@ -74,6 +74,11 @@ sudo pacman -S mesa libx11 libxi libxinerama libxcursor openal-git
 
 NOTE: If you have a package manager on here that you'd like to see added, please create an issue and add the package names if you know them!
 
+### OpenAL (Windows)
+Windows doesn't come with OpenAL by default, oftentimes it'll be installed with other games that use it. But in the case that you don't have OpenAL installed, you can download and install it from OpenAL's website [here](https://www.openal.org/downloads/)   
+
+NOTE: Download the Windows Installer
+
 ### OpenAL (Mac & Linux)
 
 For whatever reason, Apple appears to really not like OpenAL in particular. If you're on a Linux Distro which package manager doesn't have an `OpenAL(-dev)` package, you can follow these steps as well. You can compile and install [OpenAL Soft](https://github.com/kcat/openal-soft) which can work as a drop-in replacement for the otherwise deprecated OpenAL. 
